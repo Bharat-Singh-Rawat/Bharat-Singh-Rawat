@@ -81,11 +81,11 @@ I design and model charged-particle beams and their hardware setups: ion/electro
 ### 📄 Latest papers
 
 <!-- PAPERS:START -->
+- **Reduced Order Modelling Towards a Digital Twin for the AEgIS Experiment** · *Preprint (2026)*
 - **Invasiveness study of supersonic gas-curtain-based ionization profile monitor for medical accelerators** · *Instruments (2026)* · [doi](https://doi.org/10.3390/instruments10030035)
 - **Characterization of the extraction system of supersonic gas curtain-based ionization profile monitor for flash proton therapy** · *Instruments (2026)* · [doi](https://doi.org/10.3390/instruments10010004)
 - **Design studies of a Retarding Potential Energy Analyser (RPEA) for low energy antimatter experiments** · *IBIC (2025)* · [doi](https://doi.org/10.18429/JACoW-IBIC2025-MOPMO02)
 - **Faraday cups: principles, designs, and applications across scientific disciplines—a review** · *Instruments (2025)* · [doi](https://doi.org/10.3390/instruments9030020) · 🏆 Journal cover
-- **3D simulation studies of mixed plasma confinement at AEgIS** · *EXA-LEAP (2025)* · [doi](https://doi.org/10.22323/1.480.0076)
 <!-- PAPERS:END -->
 
 <sub>All papers on <a href="https://scholar.google.com/citations?hl=en&user=gQP3HLAAAAAJ&view_op=list_works&sortby=pubdate">Google Scholar</a>.</sub>
