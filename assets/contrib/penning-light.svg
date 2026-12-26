@@ -88,217 +88,222 @@
 <rect x="812.0" y="187" width="10" height="3" rx="1" fill="#bf8700" opacity=".85"/><rect x="812.0" y="202" width="10" height="3" rx="1" fill="#bf8700" opacity=".85"/>
 <rect x="827.0" y="187" width="10" height="3" rx="1" fill="#bf8700" opacity=".85"/><rect x="827.0" y="202" width="10" height="3" rx="1" fill="#bf8700" opacity=".85"/>
 <rect x="842.0" y="187" width="10" height="3" rx="1" fill="#bf8700" opacity=".85"/><rect x="842.0" y="202" width="10" height="3" rx="1" fill="#bf8700" opacity=".85"/>
-<path class="t" d="M160.9 187.0 Q132.8 151.0 163.0 115.0" stroke="#64d2ff" style="--l:98.2;animation-delay:7.63s"/>
-<path class="t" d="M162.0 187.0 Q109.4 151.0 163.0 115.0" stroke="#64d2ff" style="--l:112.5;animation-delay:7.63s"/>
-<path class="t" d="M161.7 187.0 Q216.0 158.5 163.0 130.0" stroke="#bf5af2" style="--l:96.0;animation-delay:7.70s"/>
-<path class="t" d="M160.6 187.0 Q199.1 158.5 163.0 130.0" stroke="#bf5af2" style="--l:86.2;animation-delay:7.70s"/>
-<path class="t n" d="M163.0 196.0 L211.6 215.8" stroke="#ffd60a" style="--l:62.7;animation-delay:7.30s"/>
-<path class="t" d="M179.3 187.0 Q216.3 113.5 178.0 40.0" stroke="#bf5af2" style="--l:187.2;animation-delay:7.84s"/>
-<path class="t" d="M180.3 187.0 Q217.2 113.5 178.0 40.0" stroke="#ff9f0a" style="--l:187.5;animation-delay:7.84s"/>
-<path class="t" d="M176.9 187.0 Q205.3 121.0 178.0 55.0" stroke="#bf5af2" style="--l:164.6;animation-delay:7.91s"/>
-<path class="t" d="M176.5 187.0 Q234.4 121.0 178.0 55.0" stroke="#ff9f0a" style="--l:182.1;animation-delay:7.91s"/>
-<path class="t" d="M178.6 187.0 Q208.6 121.0 178.0 55.0" stroke="#bf5af2" style="--l:166.0;animation-delay:7.91s"/>
-<path class="t" d="M175.6 187.0 Q219.4 128.5 178.0 70.0" stroke="#bf5af2" style="--l:156.6;animation-delay:7.98s"/>
-<path class="t" d="M178.0 187.0 Q157.8 128.5 178.0 70.0" stroke="#bf5af2" style="--l:143.2;animation-delay:7.98s"/>
-<path class="t" d="M178.9 187.0 Q207.2 128.5 178.0 70.0" stroke="#64d2ff" style="--l:148.3;animation-delay:7.98s"/>
-<path class="t" d="M175.0 187.0 Q207.5 136.0 178.0 85.0" stroke="#64d2ff" style="--l:132.9;animation-delay:8.05s"/>
-<path class="t" d="M176.2 187.0 Q227.0 143.5 178.0 100.0" stroke="#64d2ff" style="--l:127.4;animation-delay:8.12s"/>
-<path class="t" d="M176.6 187.0 Q143.6 143.5 178.0 100.0" stroke="#64d2ff" style="--l:117.7;animation-delay:8.12s"/>
-<path class="t" d="M179.0 187.0 Q122.8 143.5 178.0 100.0" stroke="#64d2ff" style="--l:130.9;animation-delay:8.12s"/>
-<path class="t" d="M179.7 187.0 Q221.7 151.0 178.0 115.0" stroke="#ff9f0a" style="--l:106.4;animation-delay:8.19s"/>
-<path class="t" d="M180.9 187.0 Q229.3 151.0 178.0 115.0" stroke="#64d2ff" style="--l:110.6;animation-delay:8.19s"/>
-<path class="t" d="M177.4 187.0 Q202.0 158.5 178.0 130.0" stroke="#ff9f0a" style="--l:78.4;animation-delay:8.26s"/>
-<path class="t" d="M178.5 187.0 Q137.8 158.5 178.0 130.0" stroke="#ff9f0a" style="--l:88.1;animation-delay:8.26s"/>
-<path class="t n" d="M178.0 196.0 L208.2 229.4" stroke="#ffd60a" style="--l:73.2;animation-delay:7.86s"/>
-<path class="t n" d="M178.0 196.0 L161.7 215.2" stroke="#ffd60a" style="--l:41.8;animation-delay:7.86s"/>
-<path class="t" d="M192.7 187.0 Q221.8 128.5 193.0 70.0" stroke="#bf5af2" style="--l:148.4;animation-delay:8.54s"/>
-<path class="t" d="M190.1 187.0 Q143.8 128.5 193.0 70.0" stroke="#bf5af2" style="--l:159.7;animation-delay:8.54s"/>
-<path class="t" d="M195.8 187.0 Q225.2 128.5 193.0 70.0" stroke="#bf5af2" style="--l:149.5;animation-delay:8.54s"/>
-<path class="t" d="M194.5 187.0 Q169.1 143.5 193.0 100.0" stroke="#64d2ff" style="--l:112.2;animation-delay:8.68s"/>
-<path class="t n" d="M193.0 196.0 L166.0 177.8" stroke="#ffd60a" style="--l:45.3;animation-delay:8.42s"/>
-<path class="t n" d="M193.0 196.0 L261.8 213.3" stroke="#ffd60a" style="--l:77.0;animation-delay:8.42s"/>
-<path class="t" d="M210.7 187.0 Q163.7 128.5 208.0 70.0" stroke="#ff9f0a" style="--l:158.5;animation-delay:9.10s"/>
-<path class="t" d="M208.5 187.0 Q178.6 143.5 208.0 100.0" stroke="#64d2ff" style="--l:115.2;animation-delay:9.24s"/>
-<path class="t" d="M209.9 187.0 Q179.7 151.0 208.0 115.0" stroke="#bf5af2" style="--l:98.2;animation-delay:9.31s"/>
-<path class="t n" d="M208.0 196.0 L145.8 213.8" stroke="#ffd60a" style="--l:71.7;animation-delay:8.98s"/>
-<path class="t" d="M238.0 187.0 Q180.8 121.0 238.0 55.0" stroke="#ff9f0a" style="--l:182.2;animation-delay:10.14s"/>
-<path class="t" d="M235.7 187.0 Q265.0 143.5 238.0 100.0" stroke="#64d2ff" style="--l:114.4;animation-delay:10.35s"/>
-<path class="t n" d="M238.0 196.0 L291.5 204.9" stroke="#ffd60a" style="--l:56.4;animation-delay:10.09s"/>
-<path class="t" d="M250.4 187.0 Q276.5 121.0 253.0 55.0" stroke="#ff9f0a" style="--l:162.8;animation-delay:10.70s"/>
-<path class="t" d="M253.0 187.0 Q202.8 121.0 253.0 55.0" stroke="#bf5af2" style="--l:178.0;animation-delay:10.70s"/>
-<path class="t" d="M254.0 187.0 Q283.9 128.5 253.0 70.0" stroke="#ff9f0a" style="--l:149.3;animation-delay:10.77s"/>
-<path class="t" d="M254.0 187.0 Q289.6 128.5 253.0 70.0" stroke="#ff9f0a" style="--l:152.7;animation-delay:10.77s"/>
-<path class="t" d="M250.2 187.0 Q278.5 128.5 253.0 70.0" stroke="#ff9f0a" style="--l:147.2;animation-delay:10.77s"/>
-<path class="t" d="M255.1 187.0 Q304.7 136.0 253.0 85.0" stroke="#ff9f0a" style="--l:144.7;animation-delay:10.84s"/>
-<path class="t" d="M253.9 187.0 Q199.3 143.5 253.0 100.0" stroke="#bf5af2" style="--l:129.9;animation-delay:10.91s"/>
-<path class="t" d="M251.7 187.0 Q225.6 143.5 253.0 100.0" stroke="#bf5af2" style="--l:113.5;animation-delay:10.91s"/>
-<path class="t" d="M255.6 187.0 Q280.0 143.5 253.0 100.0" stroke="#bf5af2" style="--l:112.9;animation-delay:10.91s"/>
-<path class="t" d="M252.8 187.0 Q197.8 151.0 253.0 115.0" stroke="#ff9f0a" style="--l:113.7;animation-delay:10.98s"/>
-<path class="t" d="M253.5 187.0 Q196.1 151.0 253.0 115.0" stroke="#64d2ff" style="--l:114.9;animation-delay:10.98s"/>
-<path class="t" d="M250.1 187.0 Q231.8 151.0 253.0 115.0" stroke="#64d2ff" style="--l:92.6;animation-delay:10.98s"/>
-<path class="t" d="M252.2 187.0 Q273.0 158.5 253.0 130.0" stroke="#ff9f0a" style="--l:76.1;animation-delay:11.05s"/>
-<path class="t" d="M253.9 187.0 Q234.5 158.5 253.0 130.0" stroke="#64d2ff" style="--l:75.2;animation-delay:11.05s"/>
-<path class="t" d="M255.6 187.0 Q287.4 158.5 253.0 130.0" stroke="#ff9f0a" style="--l:83.8;animation-delay:11.05s"/>
-<path class="t n" d="M253.0 196.0 L208.1 224.9" stroke="#ffd60a" style="--l:73.2;animation-delay:10.65s"/>
-<path class="t n" d="M253.0 196.0 L244.3 231.1" stroke="#ffd60a" style="--l:70.8;animation-delay:10.65s"/>
-<path class="t" d="M265.2 187.0 Q298.3 113.5 268.0 40.0" stroke="#64d2ff" style="--l:183.7;animation-delay:11.19s"/>
-<path class="t" d="M265.6 187.0 Q290.0 113.5 268.0 40.0" stroke="#ff9f0a" style="--l:178.6;animation-delay:11.19s"/>
-<path class="t" d="M267.1 187.0 Q237.7 113.5 268.0 40.0" stroke="#64d2ff" style="--l:182.6;animation-delay:11.19s"/>
-<path class="t" d="M267.8 187.0 Q314.8 121.0 268.0 55.0" stroke="#64d2ff" style="--l:176.0;animation-delay:11.26s"/>
-<path class="t" d="M265.8 187.0 Q209.5 121.0 268.0 55.0" stroke="#ff9f0a" style="--l:182.3;animation-delay:11.26s"/>
-<path class="t" d="M266.2 187.0 Q289.6 121.0 268.0 55.0" stroke="#64d2ff" style="--l:161.3;animation-delay:11.26s"/>
-<path class="t" d="M265.5 187.0 Q217.8 128.5 268.0 70.0" stroke="#ff9f0a" style="--l:160.4;animation-delay:11.33s"/>
-<path class="t" d="M266.9 187.0 Q312.9 128.5 268.0 70.0" stroke="#64d2ff" style="--l:158.3;animation-delay:11.33s"/>
-<path class="t" d="M265.4 187.0 Q239.9 128.5 268.0 70.0" stroke="#bf5af2" style="--l:147.1;animation-delay:11.33s"/>
-<path class="t" d="M270.2 187.0 Q297.6 136.0 268.0 85.0" stroke="#ff9f0a" style="--l:131.4;animation-delay:11.40s"/>
-<path class="t" d="M267.3 187.0 Q290.6 136.0 268.0 85.0" stroke="#64d2ff" style="--l:128.0;animation-delay:11.40s"/>
-<path class="t" d="M267.7 187.0 Q235.4 136.0 268.0 85.0" stroke="#bf5af2" style="--l:133.7;animation-delay:11.40s"/>
-<path class="t" d="M266.6 187.0 Q292.5 143.5 268.0 100.0" stroke="#bf5af2" style="--l:112.6;animation-delay:11.47s"/>
-<path class="t" d="M265.6 187.0 Q308.5 151.0 268.0 115.0" stroke="#ff9f0a" style="--l:105.7;animation-delay:11.54s"/>
-<path class="t" d="M266.5 187.0 Q322.3 151.0 268.0 115.0" stroke="#64d2ff" style="--l:113.7;animation-delay:11.54s"/>
-<path class="t" d="M268.2 187.0 Q214.0 151.0 268.0 115.0" stroke="#bf5af2" style="--l:113.1;animation-delay:11.54s"/>
-<path class="t" d="M270.7 187.0 Q214.6 158.5 268.0 130.0" stroke="#ff9f0a" style="--l:96.7;animation-delay:11.61s"/>
-<path class="t" d="M266.6 187.0 Q292.1 158.5 268.0 130.0" stroke="#bf5af2" style="--l:78.7;animation-delay:11.61s"/>
-<path class="t" d="M269.8 187.0 Q227.6 158.5 268.0 130.0" stroke="#bf5af2" style="--l:88.6;animation-delay:11.61s"/>
-<path class="t n" d="M268.0 196.0 L295.4 153.5" stroke="#ffd60a" style="--l:89.3;animation-delay:11.21s"/>
-<path class="t" d="M280.8 187.0 Q307.5 113.5 283.0 40.0" stroke="#64d2ff" style="--l:180.1;animation-delay:11.75s"/>
-<path class="t" d="M283.6 187.0 Q240.8 113.5 283.0 40.0" stroke="#bf5af2" style="--l:190.1;animation-delay:11.75s"/>
-<path class="t" d="M283.2 187.0 Q333.7 121.0 283.0 55.0" stroke="#bf5af2" style="--l:178.2;animation-delay:11.82s"/>
-<path class="t" d="M281.7 187.0 Q244.0 121.0 283.0 55.0" stroke="#64d2ff" style="--l:170.8;animation-delay:11.82s"/>
-<path class="t" d="M285.1 187.0 Q307.4 121.0 283.0 55.0" stroke="#64d2ff" style="--l:161.9;animation-delay:11.82s"/>
-<path class="t" d="M280.7 187.0 Q314.4 128.5 283.0 70.0" stroke="#bf5af2" style="--l:150.6;animation-delay:11.89s"/>
-<path class="t" d="M281.5 187.0 Q305.0 136.0 283.0 85.0" stroke="#ff9f0a" style="--l:127.9;animation-delay:11.96s"/>
-<path class="t" d="M285.3 187.0 Q229.1 136.0 283.0 85.0" stroke="#64d2ff" style="--l:147.3;animation-delay:11.96s"/>
-<path class="t" d="M284.4 187.0 Q252.7 136.0 283.0 85.0" stroke="#ff9f0a" style="--l:132.9;animation-delay:11.96s"/>
-<path class="t" d="M285.0 187.0 Q332.9 143.5 283.0 100.0" stroke="#bf5af2" style="--l:126.8;animation-delay:12.03s"/>
-<path class="t" d="M281.0 187.0 Q305.7 143.5 283.0 100.0" stroke="#64d2ff" style="--l:111.7;animation-delay:12.03s"/>
-<path class="t" d="M283.9 187.0 Q336.7 143.5 283.0 100.0" stroke="#64d2ff" style="--l:129.4;animation-delay:12.03s"/>
-<path class="t" d="M284.9 187.0 Q255.4 151.0 283.0 115.0" stroke="#64d2ff" style="--l:97.8;animation-delay:12.10s"/>
-<path class="t" d="M280.9 187.0 Q339.0 158.5 283.0 130.0" stroke="#ff9f0a" style="--l:98.1;animation-delay:12.17s"/>
-<path class="t n" d="M283.0 196.0 L351.1 211.4" stroke="#ffd60a" style="--l:74.7;animation-delay:11.77s"/>
-<path class="t" d="M295.2 187.0 Q263.3 113.5 298.0 40.0" stroke="#bf5af2" style="--l:184.7;animation-delay:12.30s"/>
-<path class="t" d="M295.3 187.0 Q322.1 113.5 298.0 40.0" stroke="#64d2ff" style="--l:179.9;animation-delay:12.30s"/>
-<path class="t" d="M295.3 187.0 Q276.8 113.5 298.0 40.0" stroke="#ff9f0a" style="--l:176.6;animation-delay:12.30s"/>
-<path class="t" d="M299.3 187.0 Q327.8 121.0 298.0 55.0" stroke="#ff9f0a" style="--l:165.4;animation-delay:12.37s"/>
-<path class="t" d="M300.9 187.0 Q261.6 121.0 298.0 55.0" stroke="#ff9f0a" style="--l:170.6;animation-delay:12.37s"/>
-<path class="t" d="M298.7 187.0 Q274.4 121.0 298.0 55.0" stroke="#ff9f0a" style="--l:162.2;animation-delay:12.37s"/>
-<path class="t" d="M297.5 187.0 Q257.2 128.5 298.0 70.0" stroke="#64d2ff" style="--l:155.4;animation-delay:12.44s"/>
-<path class="t" d="M296.4 187.0 Q262.9 128.5 298.0 70.0" stroke="#bf5af2" style="--l:151.6;animation-delay:12.44s"/>
-<path class="t" d="M300.3 187.0 Q349.6 128.5 298.0 70.0" stroke="#bf5af2" style="--l:161.4;animation-delay:12.44s"/>
-<path class="t" d="M295.4 187.0 Q321.0 136.0 298.0 85.0" stroke="#bf5af2" style="--l:128.8;animation-delay:12.51s"/>
-<path class="t" d="M297.2 187.0 Q271.2 136.0 298.0 85.0" stroke="#ff9f0a" style="--l:130.1;animation-delay:12.51s"/>
-<path class="t" d="M296.5 187.0 Q345.4 136.0 298.0 85.0" stroke="#bf5af2" style="--l:143.2;animation-delay:12.51s"/>
-<path class="t" d="M298.9 187.0 Q353.9 143.5 298.0 100.0" stroke="#64d2ff" style="--l:130.7;animation-delay:12.58s"/>
-<path class="t" d="M300.7 187.0 Q334.6 143.5 298.0 100.0" stroke="#bf5af2" style="--l:118.6;animation-delay:12.58s"/>
-<path class="t" d="M297.3 187.0 Q335.5 143.5 298.0 100.0" stroke="#64d2ff" style="--l:120.1;animation-delay:12.58s"/>
-<path class="t" d="M298.2 187.0 Q351.4 151.0 298.0 115.0" stroke="#ff9f0a" style="--l:112.6;animation-delay:12.65s"/>
-<path class="t" d="M300.3 187.0 Q328.4 151.0 298.0 115.0" stroke="#ff9f0a" style="--l:98.3;animation-delay:12.65s"/>
-<path class="t n" d="M298.0 196.0 L225.7 173.1" stroke="#ffd60a" style="--l:85.6;animation-delay:12.32s"/>
-<path class="t" d="M311.6 187.0 Q277.5 113.5 313.0 40.0" stroke="#64d2ff" style="--l:185.5;animation-delay:12.86s"/>
-<path class="t" d="M314.4 187.0 Q335.8 113.5 313.0 40.0" stroke="#64d2ff" style="--l:177.9;animation-delay:12.86s"/>
-<path class="t" d="M312.1 187.0 Q284.1 113.5 313.0 40.0" stroke="#bf5af2" style="--l:181.7;animation-delay:12.86s"/>
-<path class="t" d="M315.4 187.0 Q357.1 121.0 313.0 55.0" stroke="#64d2ff" style="--l:173.6;animation-delay:12.93s"/>
-<path class="t" d="M311.1 187.0 Q286.7 121.0 313.0 55.0" stroke="#ff9f0a" style="--l:163.1;animation-delay:12.93s"/>
-<path class="t" d="M313.3 187.0 Q363.3 128.5 313.0 70.0" stroke="#bf5af2" style="--l:161.2;animation-delay:13.00s"/>
-<path class="t" d="M311.9 187.0 Q330.5 128.5 313.0 70.0" stroke="#64d2ff" style="--l:141.9;animation-delay:13.00s"/>
-<path class="t" d="M313.2 187.0 Q352.6 128.5 313.0 70.0" stroke="#64d2ff" style="--l:154.7;animation-delay:13.00s"/>
-<path class="t" d="M313.4 187.0 Q349.1 136.0 313.0 85.0" stroke="#ff9f0a" style="--l:135.8;animation-delay:13.07s"/>
-<path class="t" d="M313.2 187.0 Q363.2 136.0 313.0 85.0" stroke="#bf5af2" style="--l:144.3;animation-delay:13.07s"/>
-<path class="t" d="M312.1 187.0 Q280.1 136.0 313.0 85.0" stroke="#64d2ff" style="--l:133.7;animation-delay:13.07s"/>
-<path class="t" d="M314.0 187.0 Q275.9 143.5 313.0 100.0" stroke="#64d2ff" style="--l:120.0;animation-delay:13.14s"/>
-<path class="t" d="M310.9 187.0 Q290.1 158.5 313.0 130.0" stroke="#bf5af2" style="--l:77.0;animation-delay:13.28s"/>
-<path class="t n" d="M313.0 196.0 L376.9 166.1" stroke="#ffd60a" style="--l:87.5;animation-delay:12.88s"/>
-<path class="t n" d="M313.0 196.0 L335.6 215.1" stroke="#ffd60a" style="--l:44.4;animation-delay:12.88s"/>
-<path class="t" d="M330.1 187.0 Q383.8 136.0 328.0 85.0" stroke="#ff9f0a" style="--l:147.1;animation-delay:13.63s"/>
-<path class="t n" d="M328.0 196.0 L274.6 169.6" stroke="#ffd60a" style="--l:75.2;animation-delay:13.44s"/>
-<path class="t" d="M371.0 187.0 Q406.9 151.0 373.0 115.0" stroke="#ff9f0a" style="--l:101.6;animation-delay:15.44s"/>
-<path class="t n" d="M373.0 196.0 L382.8 173.2" stroke="#ffd60a" style="--l:46.7;animation-delay:15.11s"/>
-<path class="t n" d="M373.0 196.0 L337.4 186.0" stroke="#ffd60a" style="--l:40.8;animation-delay:15.11s"/>
-<path class="t" d="M491.7 187.0 Q458.6 121.0 493.0 55.0" stroke="#bf5af2" style="--l:168.1;animation-delay:19.62s"/>
-<path class="t" d="M492.2 187.0 Q526.3 121.0 493.0 55.0" stroke="#64d2ff" style="--l:168.1;animation-delay:19.62s"/>
-<path class="t n" d="M493.0 196.0 L512.2 227.5" stroke="#ffd60a" style="--l:65.8;animation-delay:19.57s"/>
-<path class="t" d="M568.8 187.0 Q617.0 121.0 568.0 55.0" stroke="#64d2ff" style="--l:177.0;animation-delay:22.41s"/>
-<path class="t n" d="M568.0 196.0 L571.8 174.5" stroke="#ffd60a" style="--l:43.1;animation-delay:22.36s"/>
-<path class="t n" d="M568.0 196.0 L615.6 186.6" stroke="#ffd60a" style="--l:51.2;animation-delay:22.36s"/>
-<path class="t" d="M598.2 187.0 Q572.1 128.5 598.0 70.0" stroke="#bf5af2" style="--l:146.6;animation-delay:23.60s"/>
-<path class="t" d="M600.9 187.0 Q620.8 136.0 598.0 85.0" stroke="#ff9f0a" style="--l:127.1;animation-delay:23.67s"/>
-<path class="t" d="M598.7 187.0 Q546.8 136.0 598.0 85.0" stroke="#bf5af2" style="--l:145.2;animation-delay:23.67s"/>
-<path class="t n" d="M598.0 196.0 L554.3 173.2" stroke="#ffd60a" style="--l:63.2;animation-delay:23.48s"/>
-<path class="t" d="M615.8 187.0 Q660.6 113.5 613.0 40.0" stroke="#ff9f0a" style="--l:192.4;animation-delay:24.01s"/>
-<path class="t" d="M611.3 187.0 Q575.6 151.0 613.0 115.0" stroke="#64d2ff" style="--l:102.6;animation-delay:24.36s"/>
-<path class="t" d="M610.6 187.0 Q648.7 158.5 613.0 130.0" stroke="#64d2ff" style="--l:86.0;animation-delay:24.43s"/>
-<path class="t n" d="M613.0 196.0 L682.2 172.1" stroke="#ffd60a" style="--l:84.1;animation-delay:24.03s"/>
-<path class="t n" d="M613.0 196.0 L635.8 171.3" stroke="#ffd60a" style="--l:54.4;animation-delay:24.03s"/>
-<path class="t" d="M626.3 187.0 Q656.6 136.0 628.0 85.0" stroke="#64d2ff" style="--l:131.9;animation-delay:24.78s"/>
-<path class="t" d="M629.5 187.0 Q578.4 143.5 628.0 100.0" stroke="#bf5af2" style="--l:127.7;animation-delay:24.85s"/>
-<path class="t n" d="M628.0 196.0 L575.6 179.4" stroke="#ffd60a" style="--l:62.1;animation-delay:24.59s"/>
-<path class="t" d="M730.8 187.0 Q713.7 136.0 733.0 85.0" stroke="#ff9f0a" style="--l:125.2;animation-delay:28.69s"/>
-<path class="t n" d="M733.0 196.0 L726.8 231.2" stroke="#ffd60a" style="--l:70.6;animation-delay:28.50s"/>
-<path class="t" d="M748.2 187.0 Q794.6 121.0 748.0 55.0" stroke="#ff9f0a" style="--l:175.8;animation-delay:29.10s"/>
-<path class="t" d="M746.4 187.0 Q691.8 121.0 748.0 55.0" stroke="#64d2ff" style="--l:181.1;animation-delay:29.10s"/>
-<path class="t n" d="M748.0 196.0 L788.5 209.0" stroke="#ffd60a" style="--l:48.1;animation-delay:29.05s"/>
-<path class="t n" d="M748.0 196.0 L817.0 216.1" stroke="#ffd60a" style="--l:79.9;animation-delay:29.05s"/>
-<path class="t" d="M761.9 187.0 Q741.0 113.5 763.0 40.0" stroke="#64d2ff" style="--l:177.5;animation-delay:29.59s"/>
-<path class="t" d="M761.0 187.0 Q717.5 113.5 763.0 40.0" stroke="#bf5af2" style="--l:191.4;animation-delay:29.59s"/>
-<path class="t" d="M761.3 187.0 Q780.7 113.5 763.0 40.0" stroke="#bf5af2" style="--l:175.8;animation-delay:29.59s"/>
-<path class="t" d="M762.9 187.0 Q815.9 121.0 763.0 55.0" stroke="#ff9f0a" style="--l:179.6;animation-delay:29.66s"/>
-<path class="t" d="M764.4 187.0 Q732.1 121.0 763.0 55.0" stroke="#bf5af2" style="--l:166.8;animation-delay:29.66s"/>
-<path class="t" d="M761.9 187.0 Q797.3 121.0 763.0 55.0" stroke="#ff9f0a" style="--l:168.8;animation-delay:29.66s"/>
-<path class="t" d="M762.6 187.0 Q714.7 128.5 763.0 70.0" stroke="#64d2ff" style="--l:159.9;animation-delay:29.73s"/>
-<path class="t" d="M764.5 187.0 Q737.6 128.5 763.0 70.0" stroke="#bf5af2" style="--l:146.8;animation-delay:29.73s"/>
-<path class="t" d="M765.6 187.0 Q724.3 128.5 763.0 70.0" stroke="#64d2ff" style="--l:155.1;animation-delay:29.73s"/>
-<path class="t" d="M760.3 187.0 Q784.8 136.0 763.0 85.0" stroke="#ff9f0a" style="--l:128.2;animation-delay:29.80s"/>
-<path class="t" d="M761.5 187.0 Q801.2 136.0 763.0 85.0" stroke="#bf5af2" style="--l:137.6;animation-delay:29.80s"/>
-<path class="t" d="M762.5 187.0 Q733.4 143.5 763.0 100.0" stroke="#64d2ff" style="--l:115.1;animation-delay:29.87s"/>
-<path class="t" d="M761.8 187.0 Q715.0 151.0 763.0 115.0" stroke="#64d2ff" style="--l:109.1;animation-delay:29.94s"/>
-<path class="t" d="M765.1 187.0 Q736.1 151.0 763.0 115.0" stroke="#bf5af2" style="--l:97.4;animation-delay:29.94s"/>
-<path class="t" d="M760.9 187.0 Q782.7 151.0 763.0 115.0" stroke="#bf5af2" style="--l:93.1;animation-delay:29.94s"/>
-<path class="t" d="M762.7 187.0 Q804.5 158.5 763.0 130.0" stroke="#bf5af2" style="--l:88.8;animation-delay:30.01s"/>
-<path class="t" d="M760.4 187.0 Q800.0 158.5 763.0 130.0" stroke="#ff9f0a" style="--l:86.9;animation-delay:30.01s"/>
-<path class="t" d="M764.6 187.0 Q817.0 158.5 763.0 130.0" stroke="#ff9f0a" style="--l:95.8;animation-delay:30.01s"/>
-<path class="t n" d="M763.0 196.0 L717.8 218.8" stroke="#ffd60a" style="--l:64.2;animation-delay:29.61s"/>
-<path class="t" d="M779.5 187.0 Q722.9 113.5 778.0 40.0" stroke="#64d2ff" style="--l:198.2;animation-delay:30.15s"/>
-<path class="t" d="M776.8 187.0 Q798.7 113.5 778.0 40.0" stroke="#64d2ff" style="--l:177.4;animation-delay:30.15s"/>
-<path class="t" d="M778.4 187.0 Q813.9 113.5 778.0 40.0" stroke="#ff9f0a" style="--l:186.1;animation-delay:30.15s"/>
-<path class="t" d="M776.3 187.0 Q833.2 121.0 778.0 55.0" stroke="#64d2ff" style="--l:181.5;animation-delay:30.22s"/>
-<path class="t" d="M779.2 187.0 Q813.2 121.0 778.0 55.0" stroke="#64d2ff" style="--l:168.6;animation-delay:30.22s"/>
-<path class="t" d="M775.6 187.0 Q825.3 121.0 778.0 55.0" stroke="#64d2ff" style="--l:177.0;animation-delay:30.22s"/>
-<path class="t" d="M780.9 187.0 Q724.2 128.5 778.0 70.0" stroke="#ff9f0a" style="--l:164.2;animation-delay:30.29s"/>
-<path class="t" d="M778.8 187.0 Q721.2 128.5 778.0 70.0" stroke="#ff9f0a" style="--l:165.4;animation-delay:30.29s"/>
-<path class="t" d="M778.2 187.0 Q756.9 128.5 778.0 70.0" stroke="#ff9f0a" style="--l:143.8;animation-delay:30.29s"/>
-<path class="t" d="M775.4 187.0 Q797.9 136.0 778.0 85.0" stroke="#ff9f0a" style="--l:127.0;animation-delay:30.36s"/>
-<path class="t" d="M780.5 187.0 Q817.1 136.0 778.0 85.0" stroke="#bf5af2" style="--l:137.0;animation-delay:30.36s"/>
-<path class="t" d="M780.8 187.0 Q758.0 136.0 778.0 85.0" stroke="#bf5af2" style="--l:127.2;animation-delay:30.36s"/>
-<path class="t" d="M779.6 187.0 Q729.0 143.5 778.0 100.0" stroke="#64d2ff" style="--l:127.3;animation-delay:30.43s"/>
-<path class="t" d="M775.5 187.0 Q746.1 151.0 778.0 115.0" stroke="#bf5af2" style="--l:99.1;animation-delay:30.50s"/>
-<path class="t" d="M779.9 187.0 Q751.6 158.5 778.0 130.0" stroke="#64d2ff" style="--l:80.3;animation-delay:30.57s"/>
-<path class="t" d="M775.5 187.0 Q802.5 158.5 778.0 130.0" stroke="#64d2ff" style="--l:79.4;animation-delay:30.57s"/>
-<path class="t" d="M776.9 187.0 Q800.0 158.5 778.0 130.0" stroke="#ff9f0a" style="--l:77.4;animation-delay:30.57s"/>
-<path class="t n" d="M778.0 196.0 L715.0 208.6" stroke="#ffd60a" style="--l:67.9;animation-delay:30.17s"/>
-<path class="t n" d="M778.0 196.0 L796.0 169.3" stroke="#ffd60a" style="--l:56.4;animation-delay:30.17s"/>
-<path class="t" d="M792.3 187.0 Q841.5 113.5 793.0 40.0" stroke="#64d2ff" style="--l:194.0;animation-delay:30.71s"/>
-<path class="t" d="M791.6 187.0 Q762.8 113.5 793.0 40.0" stroke="#bf5af2" style="--l:182.4;animation-delay:30.71s"/>
-<path class="t" d="M794.9 187.0 Q845.6 113.5 793.0 40.0" stroke="#ff9f0a" style="--l:195.6;animation-delay:30.71s"/>
-<path class="t" d="M794.2 187.0 Q772.4 121.0 793.0 55.0" stroke="#ff9f0a" style="--l:160.6;animation-delay:30.78s"/>
-<path class="t" d="M790.6 187.0 Q829.2 121.0 793.0 55.0" stroke="#64d2ff" style="--l:170.3;animation-delay:30.78s"/>
-<path class="t" d="M790.7 187.0 Q735.3 121.0 793.0 55.0" stroke="#bf5af2" style="--l:181.8;animation-delay:30.78s"/>
-<path class="t" d="M795.6 187.0 Q821.4 143.5 793.0 100.0" stroke="#bf5af2" style="--l:113.7;animation-delay:30.99s"/>
-<path class="t" d="M790.9 187.0 Q824.8 143.5 793.0 100.0" stroke="#64d2ff" style="--l:117.2;animation-delay:30.99s"/>
-<path class="t n" d="M793.0 196.0 L840.4 163.2" stroke="#ffd60a" style="--l:80.9;animation-delay:30.73s"/>
-<path class="t" d="M807.4 187.0 Q780.3 113.5 808.0 40.0" stroke="#64d2ff" style="--l:181.1;animation-delay:31.26s"/>
-<path class="t" d="M807.5 187.0 Q756.1 113.5 808.0 40.0" stroke="#bf5af2" style="--l:195.6;animation-delay:31.26s"/>
-<path class="t n" d="M808.0 196.0 L771.6 209.1" stroke="#ffd60a" style="--l:44.8;animation-delay:31.28s"/>
-<path class="t n" d="M808.0 196.0 L871.9 216.3" stroke="#ffd60a" style="--l:75.7;animation-delay:31.28s"/>
-<path class="t" d="M823.9 187.0 Q858.8 143.5 823.0 100.0" stroke="#ff9f0a" style="--l:118.7;animation-delay:32.10s"/>
-<path class="t" d="M823.1 187.0 Q802.2 143.5 823.0 100.0" stroke="#64d2ff" style="--l:109.9;animation-delay:32.10s"/>
-<path class="t" d="M824.3 187.0 Q767.4 143.5 823.0 100.0" stroke="#bf5af2" style="--l:131.2;animation-delay:32.10s"/>
-<path class="t" d="M824.3 187.0 Q787.8 151.0 823.0 115.0" stroke="#bf5af2" style="--l:102.2;animation-delay:32.17s"/>
-<path class="t n" d="M823.0 196.0 L833.0 227.4" stroke="#ffd60a" style="--l:63.7;animation-delay:31.84s"/>
-<path class="t n" d="M823.0 196.0 L859.9 170.5" stroke="#ffd60a" style="--l:63.0;animation-delay:31.84s"/>
-<path class="t" d="M839.1 187.0 Q786.1 113.5 838.0 40.0" stroke="#ff9f0a" style="--l:196.1;animation-delay:32.38s"/>
-<path class="t" d="M835.9 187.0 Q874.7 121.0 838.0 55.0" stroke="#bf5af2" style="--l:170.5;animation-delay:32.45s"/>
-<path class="t n" d="M838.0 196.0 L833.5 170.7" stroke="#ffd60a" style="--l:50.8;animation-delay:32.40s"/>
-<path class="t n" d="M838.0 196.0 L776.6 182.8" stroke="#ffd60a" style="--l:66.8;animation-delay:32.40s"/>
+<path class="t" d="M164.6 187.0 Q130.4 151.0 163.0 115.0" stroke="#ff9f0a" style="--l:100.7;animation-delay:7.63s"/>
+<path class="t" d="M165.2 187.0 Q128.2 151.0 163.0 115.0" stroke="#bf5af2" style="--l:102.2;animation-delay:7.63s"/>
+<path class="t" d="M163.6 187.0 Q132.1 158.5 163.0 130.0" stroke="#bf5af2" style="--l:82.6;animation-delay:7.70s"/>
+<path class="t" d="M163.3 187.0 Q206.4 158.5 163.0 130.0" stroke="#64d2ff" style="--l:89.8;animation-delay:7.70s"/>
+<path class="t n" d="M163.0 196.0 L119.2 164.5" stroke="#ffd60a" style="--l:76.8;animation-delay:7.30s"/>
+<path class="t n" d="M163.0 196.0 L120.3 222.7" stroke="#ffd60a" style="--l:68.3;animation-delay:7.30s"/>
+<path class="t" d="M176.0 187.0 Q149.1 113.5 178.0 40.0" stroke="#ff9f0a" style="--l:181.4;animation-delay:7.84s"/>
+<path class="t" d="M176.7 187.0 Q158.8 113.5 178.0 40.0" stroke="#bf5af2" style="--l:175.8;animation-delay:7.84s"/>
+<path class="t" d="M177.1 187.0 Q151.8 121.0 178.0 55.0" stroke="#ff9f0a" style="--l:163.3;animation-delay:7.91s"/>
+<path class="t" d="M175.4 187.0 Q145.8 121.0 178.0 55.0" stroke="#64d2ff" style="--l:166.4;animation-delay:7.91s"/>
+<path class="t" d="M175.1 187.0 Q202.7 121.0 178.0 55.0" stroke="#ff9f0a" style="--l:163.5;animation-delay:7.91s"/>
+<path class="t" d="M177.6 187.0 Q215.2 128.5 178.0 70.0" stroke="#64d2ff" style="--l:153.5;animation-delay:7.98s"/>
+<path class="t" d="M179.6 187.0 Q160.1 128.5 178.0 70.0" stroke="#64d2ff" style="--l:142.3;animation-delay:7.98s"/>
+<path class="t" d="M178.3 187.0 Q209.4 128.5 178.0 70.0" stroke="#64d2ff" style="--l:149.8;animation-delay:7.98s"/>
+<path class="t" d="M179.9 187.0 Q124.3 136.0 178.0 85.0" stroke="#64d2ff" style="--l:147.1;animation-delay:8.05s"/>
+<path class="t" d="M176.8 187.0 Q212.2 143.5 178.0 100.0" stroke="#bf5af2" style="--l:118.3;animation-delay:8.12s"/>
+<path class="t" d="M179.6 187.0 Q123.7 143.5 178.0 100.0" stroke="#64d2ff" style="--l:130.5;animation-delay:8.12s"/>
+<path class="t" d="M177.1 187.0 Q148.1 143.5 178.0 100.0" stroke="#ff9f0a" style="--l:115.1;animation-delay:8.12s"/>
+<path class="t" d="M176.1 187.0 Q134.7 151.0 178.0 115.0" stroke="#bf5af2" style="--l:106.1;animation-delay:8.19s"/>
+<path class="t" d="M176.6 187.0 Q202.2 151.0 178.0 115.0" stroke="#bf5af2" style="--l:95.6;animation-delay:8.19s"/>
+<path class="t" d="M180.0 187.0 Q225.3 158.5 178.0 130.0" stroke="#ff9f0a" style="--l:91.7;animation-delay:8.26s"/>
+<path class="t" d="M175.8 187.0 Q147.2 158.5 178.0 130.0" stroke="#ff9f0a" style="--l:81.7;animation-delay:8.26s"/>
+<path class="t n" d="M178.0 196.0 L236.8 164.6" stroke="#ffd60a" style="--l:86.0;animation-delay:7.86s"/>
+<path class="t n" d="M178.0 196.0 L136.4 206.1" stroke="#ffd60a" style="--l:46.3;animation-delay:7.86s"/>
+<path class="t" d="M193.0 187.0 Q172.2 128.5 193.0 70.0" stroke="#bf5af2" style="--l:143.5;animation-delay:8.54s"/>
+<path class="t" d="M194.8 187.0 Q169.3 128.5 193.0 70.0" stroke="#64d2ff" style="--l:145.8;animation-delay:8.54s"/>
+<path class="t" d="M192.6 187.0 Q235.4 128.5 193.0 70.0" stroke="#64d2ff" style="--l:156.6;animation-delay:8.54s"/>
+<path class="t" d="M190.6 187.0 Q243.7 143.5 193.0 100.0" stroke="#bf5af2" style="--l:128.6;animation-delay:8.68s"/>
+<path class="t n" d="M193.0 196.0 L183.7 176.4" stroke="#ffd60a" style="--l:40.3;animation-delay:8.42s"/>
+<path class="t n" d="M193.0 196.0 L150.8 171.4" stroke="#ffd60a" style="--l:64.8;animation-delay:8.42s"/>
+<path class="t" d="M207.1 187.0 Q173.2 128.5 208.0 70.0" stroke="#ff9f0a" style="--l:151.6;animation-delay:9.10s"/>
+<path class="t" d="M206.6 187.0 Q226.8 143.5 208.0 100.0" stroke="#ff9f0a" style="--l:109.2;animation-delay:9.24s"/>
+<path class="t" d="M208.4 187.0 Q182.2 151.0 208.0 115.0" stroke="#64d2ff" style="--l:96.2;animation-delay:9.31s"/>
+<path class="t n" d="M208.0 196.0 L279.8 175.7" stroke="#ffd60a" style="--l:82.5;animation-delay:8.98s"/>
+<path class="t n" d="M208.0 196.0 L188.9 160.8" stroke="#ffd60a" style="--l:73.0;animation-delay:8.98s"/>
+<path class="t" d="M238.5 187.0 Q184.6 121.0 238.0 55.0" stroke="#64d2ff" style="--l:180.0;animation-delay:10.14s"/>
+<path class="t" d="M235.8 187.0 Q203.0 143.5 238.0 100.0" stroke="#ff9f0a" style="--l:117.8;animation-delay:10.35s"/>
+<path class="t n" d="M238.0 196.0 L196.3 181.1" stroke="#ffd60a" style="--l:51.3;animation-delay:10.09s"/>
+<path class="t n" d="M238.0 196.0 L248.1 232.0" stroke="#ffd60a" style="--l:72.8;animation-delay:10.09s"/>
+<path class="t" d="M251.5 187.0 Q226.5 121.0 253.0 55.0" stroke="#ff9f0a" style="--l:163.3;animation-delay:10.70s"/>
+<path class="t" d="M251.9 187.0 Q279.3 121.0 253.0 55.0" stroke="#bf5af2" style="--l:164.0;animation-delay:10.70s"/>
+<path class="t" d="M250.1 187.0 Q304.0 128.5 253.0 70.0" stroke="#ff9f0a" style="--l:162.6;animation-delay:10.77s"/>
+<path class="t" d="M255.6 187.0 Q207.0 128.5 253.0 70.0" stroke="#ff9f0a" style="--l:159.5;animation-delay:10.77s"/>
+<path class="t" d="M253.2 187.0 Q197.6 128.5 253.0 70.0" stroke="#bf5af2" style="--l:164.3;animation-delay:10.77s"/>
+<path class="t" d="M250.5 187.0 Q202.0 136.0 253.0 85.0" stroke="#64d2ff" style="--l:144.1;animation-delay:10.84s"/>
+<path class="t" d="M255.4 187.0 Q274.8 143.5 253.0 100.0" stroke="#bf5af2" style="--l:109.9;animation-delay:10.91s"/>
+<path class="t" d="M253.0 187.0 Q223.4 143.5 253.0 100.0" stroke="#64d2ff" style="--l:115.2;animation-delay:10.91s"/>
+<path class="t" d="M254.7 187.0 Q198.4 143.5 253.0 100.0" stroke="#ff9f0a" style="--l:130.7;animation-delay:10.91s"/>
+<path class="t" d="M255.7 187.0 Q278.0 151.0 253.0 115.0" stroke="#bf5af2" style="--l:94.9;animation-delay:10.98s"/>
+<path class="t" d="M253.7 187.0 Q310.7 151.0 253.0 115.0" stroke="#ff9f0a" style="--l:115.1;animation-delay:10.98s"/>
+<path class="t" d="M250.6 187.0 Q226.9 151.0 253.0 115.0" stroke="#ff9f0a" style="--l:95.6;animation-delay:10.98s"/>
+<path class="t" d="M255.3 187.0 Q291.7 158.5 253.0 130.0" stroke="#bf5af2" style="--l:86.4;animation-delay:11.05s"/>
+<path class="t" d="M255.8 187.0 Q215.9 158.5 253.0 130.0" stroke="#ff9f0a" style="--l:87.0;animation-delay:11.05s"/>
+<path class="t" d="M253.8 187.0 Q299.2 158.5 253.0 130.0" stroke="#bf5af2" style="--l:91.3;animation-delay:11.05s"/>
+<path class="t n" d="M253.0 196.0 L268.7 222.8" stroke="#ffd60a" style="--l:55.8;animation-delay:10.65s"/>
+<path class="t n" d="M253.0 196.0 L248.8 157.6" stroke="#ffd60a" style="--l:77.0;animation-delay:10.65s"/>
+<path class="t" d="M267.5 187.0 Q286.0 113.5 268.0 40.0" stroke="#64d2ff" style="--l:175.6;animation-delay:11.19s"/>
+<path class="t" d="M268.6 187.0 Q306.1 113.5 268.0 40.0" stroke="#64d2ff" style="--l:187.4;animation-delay:11.19s"/>
+<path class="t" d="M268.9 187.0 Q303.9 113.5 268.0 40.0" stroke="#ff9f0a" style="--l:185.9;animation-delay:11.19s"/>
+<path class="t" d="M266.5 187.0 Q239.3 121.0 268.0 55.0" stroke="#64d2ff" style="--l:164.6;animation-delay:11.26s"/>
+<path class="t" d="M265.2 187.0 Q213.1 121.0 268.0 55.0" stroke="#64d2ff" style="--l:180.0;animation-delay:11.26s"/>
+<path class="t" d="M265.3 187.0 Q217.4 121.0 268.0 55.0" stroke="#64d2ff" style="--l:177.4;animation-delay:11.26s"/>
+<path class="t" d="M267.6 187.0 Q237.6 128.5 268.0 70.0" stroke="#ff9f0a" style="--l:149.1;animation-delay:11.33s"/>
+<path class="t" d="M270.7 187.0 Q225.4 128.5 268.0 70.0" stroke="#bf5af2" style="--l:157.4;animation-delay:11.33s"/>
+<path class="t" d="M268.4 187.0 Q226.0 128.5 268.0 70.0" stroke="#bf5af2" style="--l:156.4;animation-delay:11.33s"/>
+<path class="t" d="M270.1 187.0 Q246.0 136.0 268.0 85.0" stroke="#64d2ff" style="--l:128.1;animation-delay:11.40s"/>
+<path class="t" d="M266.0 187.0 Q292.3 136.0 268.0 85.0" stroke="#ff9f0a" style="--l:129.4;animation-delay:11.40s"/>
+<path class="t" d="M269.5 187.0 Q231.4 136.0 268.0 85.0" stroke="#ff9f0a" style="--l:136.7;animation-delay:11.40s"/>
+<path class="t" d="M268.8 187.0 Q306.7 143.5 268.0 100.0" stroke="#ff9f0a" style="--l:120.4;animation-delay:11.47s"/>
+<path class="t" d="M270.2 187.0 Q224.4 151.0 268.0 115.0" stroke="#64d2ff" style="--l:107.5;animation-delay:11.54s"/>
+<path class="t" d="M266.7 187.0 Q216.6 151.0 268.0 115.0" stroke="#64d2ff" style="--l:111.1;animation-delay:11.54s"/>
+<path class="t" d="M266.0 187.0 Q212.8 151.0 268.0 115.0" stroke="#bf5af2" style="--l:113.2;animation-delay:11.54s"/>
+<path class="t" d="M268.7 187.0 Q233.2 158.5 268.0 130.0" stroke="#64d2ff" style="--l:84.9;animation-delay:11.61s"/>
+<path class="t" d="M269.9 187.0 Q218.7 158.5 268.0 130.0" stroke="#bf5af2" style="--l:94.0;animation-delay:11.61s"/>
+<path class="t" d="M268.6 187.0 Q233.5 158.5 268.0 130.0" stroke="#ff9f0a" style="--l:84.8;animation-delay:11.61s"/>
+<path class="t n" d="M268.0 196.0 L331.6 181.9" stroke="#ffd60a" style="--l:69.6;animation-delay:11.21s"/>
+<path class="t" d="M283.6 187.0 Q321.3 113.5 283.0 40.0" stroke="#64d2ff" style="--l:187.5;animation-delay:11.75s"/>
+<path class="t" d="M283.4 187.0 Q306.2 113.5 283.0 40.0" stroke="#bf5af2" style="--l:178.4;animation-delay:11.75s"/>
+<path class="t" d="M285.6 187.0 Q253.0 121.0 283.0 55.0" stroke="#bf5af2" style="--l:166.6;animation-delay:11.82s"/>
+<path class="t" d="M282.7 187.0 Q243.6 121.0 283.0 55.0" stroke="#64d2ff" style="--l:171.4;animation-delay:11.82s"/>
+<path class="t" d="M281.0 187.0 Q253.6 121.0 283.0 55.0" stroke="#64d2ff" style="--l:164.9;animation-delay:11.82s"/>
+<path class="t" d="M284.2 187.0 Q243.4 128.5 283.0 70.0" stroke="#64d2ff" style="--l:155.2;animation-delay:11.89s"/>
+<path class="t" d="M285.0 187.0 Q318.2 136.0 283.0 85.0" stroke="#ff9f0a" style="--l:134.8;animation-delay:11.96s"/>
+<path class="t" d="M283.8 187.0 Q327.0 136.0 283.0 85.0" stroke="#64d2ff" style="--l:140.4;animation-delay:11.96s"/>
+<path class="t" d="M284.6 187.0 Q313.0 136.0 283.0 85.0" stroke="#bf5af2" style="--l:131.7;animation-delay:11.96s"/>
+<path class="t" d="M283.2 187.0 Q320.9 143.5 283.0 100.0" stroke="#64d2ff" style="--l:120.1;animation-delay:12.03s"/>
+<path class="t" d="M284.9 187.0 Q251.3 143.5 283.0 100.0" stroke="#bf5af2" style="--l:117.1;animation-delay:12.03s"/>
+<path class="t" d="M280.5 187.0 Q249.0 143.5 283.0 100.0" stroke="#bf5af2" style="--l:117.1;animation-delay:12.03s"/>
+<path class="t" d="M284.3 187.0 Q306.3 151.0 283.0 115.0" stroke="#ff9f0a" style="--l:94.2;animation-delay:12.10s"/>
+<path class="t" d="M282.0 187.0 Q240.5 158.5 283.0 130.0" stroke="#64d2ff" style="--l:89.1;animation-delay:12.17s"/>
+<path class="t n" d="M283.0 196.0 L276.0 161.4" stroke="#ffd60a" style="--l:69.6;animation-delay:11.77s"/>
+<path class="t n" d="M283.0 196.0 L228.8 169.2" stroke="#ffd60a" style="--l:76.3;animation-delay:11.77s"/>
+<path class="t" d="M297.1 187.0 Q326.9 113.5 298.0 40.0" stroke="#64d2ff" style="--l:182.3;animation-delay:12.30s"/>
+<path class="t" d="M300.3 187.0 Q279.0 113.5 298.0 40.0" stroke="#64d2ff" style="--l:176.7;animation-delay:12.30s"/>
+<path class="t" d="M296.0 187.0 Q246.6 113.5 298.0 40.0" stroke="#ff9f0a" style="--l:194.9;animation-delay:12.30s"/>
+<path class="t" d="M296.1 187.0 Q260.7 121.0 298.0 55.0" stroke="#bf5af2" style="--l:169.7;animation-delay:12.37s"/>
+<path class="t" d="M297.4 187.0 Q252.0 121.0 298.0 55.0" stroke="#ff9f0a" style="--l:175.3;animation-delay:12.37s"/>
+<path class="t" d="M299.2 187.0 Q354.3 121.0 298.0 55.0" stroke="#bf5af2" style="--l:181.3;animation-delay:12.37s"/>
+<path class="t" d="M297.3 187.0 Q260.8 128.5 298.0 70.0" stroke="#64d2ff" style="--l:153.2;animation-delay:12.44s"/>
+<path class="t" d="M298.5 187.0 Q328.8 128.5 298.0 70.0" stroke="#64d2ff" style="--l:149.4;animation-delay:12.44s"/>
+<path class="t" d="M300.0 187.0 Q272.0 128.5 298.0 70.0" stroke="#ff9f0a" style="--l:147.3;animation-delay:12.44s"/>
+<path class="t" d="M297.1 187.0 Q325.9 136.0 298.0 85.0" stroke="#bf5af2" style="--l:131.2;animation-delay:12.51s"/>
+<path class="t" d="M299.3 187.0 Q257.4 136.0 298.0 85.0" stroke="#ff9f0a" style="--l:139.0;animation-delay:12.51s"/>
+<path class="t" d="M295.9 187.0 Q239.2 136.0 298.0 85.0" stroke="#64d2ff" style="--l:148.9;animation-delay:12.51s"/>
+<path class="t" d="M295.5 187.0 Q341.6 143.5 298.0 100.0" stroke="#64d2ff" style="--l:124.4;animation-delay:12.58s"/>
+<path class="t" d="M298.6 187.0 Q279.4 143.5 298.0 100.0" stroke="#64d2ff" style="--l:108.8;animation-delay:12.58s"/>
+<path class="t" d="M299.8 187.0 Q267.8 143.5 298.0 100.0" stroke="#64d2ff" style="--l:116.1;animation-delay:12.58s"/>
+<path class="t" d="M300.4 187.0 Q334.6 151.0 298.0 115.0" stroke="#bf5af2" style="--l:101.9;animation-delay:12.65s"/>
+<path class="t" d="M299.9 187.0 Q333.4 151.0 298.0 115.0" stroke="#bf5af2" style="--l:101.4;animation-delay:12.65s"/>
+<path class="t n" d="M298.0 196.0 L286.3 157.7" stroke="#ffd60a" style="--l:77.4;animation-delay:12.32s"/>
+<path class="t n" d="M298.0 196.0 L311.7 230.9" stroke="#ffd60a" style="--l:71.2;animation-delay:12.32s"/>
+<path class="t" d="M311.0 187.0 Q292.3 113.5 313.0 40.0" stroke="#bf5af2" style="--l:176.4;animation-delay:12.86s"/>
+<path class="t" d="M314.2 187.0 Q333.6 113.5 313.0 40.0" stroke="#64d2ff" style="--l:176.7;animation-delay:12.86s"/>
+<path class="t" d="M314.6 187.0 Q269.4 113.5 313.0 40.0" stroke="#ff9f0a" style="--l:191.3;animation-delay:12.86s"/>
+<path class="t" d="M315.1 187.0 Q286.1 121.0 313.0 55.0" stroke="#64d2ff" style="--l:164.6;animation-delay:12.93s"/>
+<path class="t" d="M312.5 187.0 Q255.3 121.0 313.0 55.0" stroke="#bf5af2" style="--l:182.3;animation-delay:12.93s"/>
+<path class="t" d="M310.8 187.0 Q258.8 128.5 313.0 70.0" stroke="#ff9f0a" style="--l:162.9;animation-delay:13.00s"/>
+<path class="t" d="M315.5 187.0 Q273.2 128.5 313.0 70.0" stroke="#bf5af2" style="--l:155.7;animation-delay:13.00s"/>
+<path class="t" d="M314.6 187.0 Q291.6 128.5 313.0 70.0" stroke="#64d2ff" style="--l:144.4;animation-delay:13.00s"/>
+<path class="t" d="M311.4 187.0 Q339.3 136.0 313.0 85.0" stroke="#bf5af2" style="--l:130.5;animation-delay:13.07s"/>
+<path class="t" d="M311.4 187.0 Q337.5 136.0 313.0 85.0" stroke="#64d2ff" style="--l:129.4;animation-delay:13.07s"/>
+<path class="t" d="M314.1 187.0 Q272.6 136.0 313.0 85.0" stroke="#64d2ff" style="--l:138.9;animation-delay:13.07s"/>
+<path class="t" d="M315.5 187.0 Q363.4 143.5 313.0 100.0" stroke="#64d2ff" style="--l:127.0;animation-delay:13.14s"/>
+<path class="t" d="M315.0 187.0 Q276.8 158.5 313.0 130.0" stroke="#64d2ff" style="--l:86.2;animation-delay:13.28s"/>
+<path class="t n" d="M313.0 196.0 L291.5 177.5" stroke="#ffd60a" style="--l:42.8;animation-delay:12.88s"/>
+<path class="t n" d="M313.0 196.0 L283.7 157.1" stroke="#ffd60a" style="--l:83.2;animation-delay:12.88s"/>
+<path class="t" d="M328.6 187.0 Q289.6 136.0 328.0 85.0" stroke="#ff9f0a" style="--l:137.5;animation-delay:13.63s"/>
+<path class="t n" d="M328.0 196.0 L337.0 216.2" stroke="#ffd60a" style="--l:41.4;animation-delay:13.44s"/>
+<path class="t n" d="M328.0 196.0 L333.7 228.7" stroke="#ffd60a" style="--l:65.7;animation-delay:13.44s"/>
+<path class="t" d="M371.7 187.0 Q393.6 151.0 373.0 115.0" stroke="#64d2ff" style="--l:93.4;animation-delay:15.44s"/>
+<path class="t n" d="M373.0 196.0 L393.1 239.8" stroke="#ffd60a" style="--l:90.0;animation-delay:15.11s"/>
+<path class="t" d="M495.8 187.0 Q471.5 121.0 493.0 55.0" stroke="#ff9f0a" style="--l:161.6;animation-delay:19.62s"/>
+<path class="t" d="M492.9 187.0 Q472.8 121.0 493.0 55.0" stroke="#bf5af2" style="--l:159.9;animation-delay:19.62s"/>
+<path class="t n" d="M493.0 196.0 L510.7 215.8" stroke="#ffd60a" style="--l:43.3;animation-delay:19.57s"/>
+<path class="t n" d="M493.0 196.0 L503.2 175.0" stroke="#ffd60a" style="--l:43.2;animation-delay:19.57s"/>
+<path class="t" d="M565.3 187.0 Q547.4 121.0 568.0 55.0" stroke="#64d2ff" style="--l:159.4;animation-delay:22.41s"/>
+<path class="t n" d="M568.0 196.0 L630.9 208.4" stroke="#ffd60a" style="--l:67.5;animation-delay:22.36s"/>
+<path class="t n" d="M568.0 196.0 L538.8 161.3" stroke="#ffd60a" style="--l:75.4;animation-delay:22.36s"/>
+<path class="t" d="M596.1 187.0 Q649.5 128.5 598.0 70.0" stroke="#ff9f0a" style="--l:162.5;animation-delay:23.60s"/>
+<path class="t" d="M595.7 187.0 Q541.8 136.0 598.0 85.0" stroke="#64d2ff" style="--l:147.3;animation-delay:23.67s"/>
+<path class="t" d="M599.6 187.0 Q621.4 136.0 598.0 85.0" stroke="#bf5af2" style="--l:127.8;animation-delay:23.67s"/>
+<path class="t n" d="M598.0 196.0 L569.7 166.5" stroke="#ffd60a" style="--l:65.4;animation-delay:23.48s"/>
+<path class="t n" d="M598.0 196.0 L663.8 213.2" stroke="#ffd60a" style="--l:74.3;animation-delay:23.48s"/>
+<path class="t" d="M614.1 187.0 Q588.3 113.5 613.0 40.0" stroke="#64d2ff" style="--l:179.8;animation-delay:24.01s"/>
+<path class="t" d="M611.5 187.0 Q663.9 151.0 613.0 115.0" stroke="#bf5af2" style="--l:111.6;animation-delay:24.36s"/>
+<path class="t" d="M614.8 187.0 Q582.1 158.5 613.0 130.0" stroke="#bf5af2" style="--l:83.0;animation-delay:24.43s"/>
+<path class="t n" d="M613.0 196.0 L622.1 217.4" stroke="#ffd60a" style="--l:43.7;animation-delay:24.03s"/>
+<path class="t n" d="M613.0 196.0 L592.1 165.5" stroke="#ffd60a" style="--l:64.4;animation-delay:24.03s"/>
+<path class="t" d="M625.7 187.0 Q595.2 136.0 628.0 85.0" stroke="#ff9f0a" style="--l:133.3;animation-delay:24.78s"/>
+<path class="t" d="M628.0 187.0 Q652.5 143.5 628.0 100.0" stroke="#ff9f0a" style="--l:112.1;animation-delay:24.85s"/>
+<path class="t n" d="M628.0 196.0 L631.5 239.5" stroke="#ffd60a" style="--l:87.0;animation-delay:24.59s"/>
+<path class="t" d="M735.5 187.0 Q685.3 136.0 733.0 85.0" stroke="#64d2ff" style="--l:143.6;animation-delay:28.69s"/>
+<path class="t n" d="M733.0 196.0 L677.4 165.4" stroke="#ffd60a" style="--l:82.7;animation-delay:28.50s"/>
+<path class="t" d="M746.4 187.0 Q692.0 121.0 748.0 55.0" stroke="#ff9f0a" style="--l:181.0;animation-delay:29.10s"/>
+<path class="t" d="M749.5 187.0 Q713.4 121.0 748.0 55.0" stroke="#bf5af2" style="--l:169.1;animation-delay:29.10s"/>
+<path class="t n" d="M748.0 196.0 L727.6 227.0" stroke="#ffd60a" style="--l:65.2;animation-delay:29.05s"/>
+<path class="t n" d="M748.0 196.0 L727.0 161.3" stroke="#ffd60a" style="--l:72.6;animation-delay:29.05s"/>
+<path class="t" d="M762.5 187.0 Q705.7 113.5 763.0 40.0" stroke="#bf5af2" style="--l:198.9;animation-delay:29.59s"/>
+<path class="t" d="M762.8 187.0 Q798.3 113.5 763.0 40.0" stroke="#ff9f0a" style="--l:185.9;animation-delay:29.59s"/>
+<path class="t" d="M760.1 187.0 Q727.1 113.5 763.0 40.0" stroke="#64d2ff" style="--l:185.4;animation-delay:29.59s"/>
+<path class="t" d="M763.0 187.0 Q787.2 121.0 763.0 55.0" stroke="#64d2ff" style="--l:162.4;animation-delay:29.66s"/>
+<path class="t" d="M760.1 187.0 Q716.4 121.0 763.0 55.0" stroke="#ff9f0a" style="--l:175.0;animation-delay:29.66s"/>
+<path class="t" d="M760.2 187.0 Q804.5 121.0 763.0 55.0" stroke="#bf5af2" style="--l:173.6;animation-delay:29.66s"/>
+<path class="t" d="M762.5 187.0 Q782.8 128.5 763.0 70.0" stroke="#bf5af2" style="--l:143.1;animation-delay:29.73s"/>
+<path class="t" d="M763.3 187.0 Q786.6 128.5 763.0 70.0" stroke="#64d2ff" style="--l:145.1;animation-delay:29.73s"/>
+<path class="t" d="M764.1 187.0 Q712.3 128.5 763.0 70.0" stroke="#64d2ff" style="--l:161.8;animation-delay:29.73s"/>
+<path class="t" d="M760.2 187.0 Q779.7 136.0 763.0 85.0" stroke="#ff9f0a" style="--l:125.2;animation-delay:29.80s"/>
+<path class="t" d="M760.8 187.0 Q731.9 136.0 763.0 85.0" stroke="#64d2ff" style="--l:132.2;animation-delay:29.80s"/>
+<path class="t" d="M764.4 187.0 Q744.5 143.5 763.0 100.0" stroke="#ff9f0a" style="--l:109.0;animation-delay:29.87s"/>
+<path class="t" d="M761.5 187.0 Q705.9 151.0 763.0 115.0" stroke="#64d2ff" style="--l:114.5;animation-delay:29.94s"/>
+<path class="t" d="M763.6 187.0 Q784.3 151.0 763.0 115.0" stroke="#64d2ff" style="--l:93.3;animation-delay:29.94s"/>
+<path class="t" d="M764.0 187.0 Q731.6 151.0 763.0 115.0" stroke="#64d2ff" style="--l:99.8;animation-delay:29.94s"/>
+<path class="t" d="M761.3 187.0 Q721.0 158.5 763.0 130.0" stroke="#bf5af2" style="--l:88.6;animation-delay:30.01s"/>
+<path class="t" d="M763.2 187.0 Q812.8 158.5 763.0 130.0" stroke="#64d2ff" style="--l:93.6;animation-delay:30.01s"/>
+<path class="t" d="M762.1 187.0 Q781.6 158.5 763.0 130.0" stroke="#64d2ff" style="--l:75.3;animation-delay:30.01s"/>
+<path class="t n" d="M763.0 196.0 L758.1 237.3" stroke="#ffd60a" style="--l:82.7;animation-delay:29.61s"/>
+<path class="t" d="M777.3 187.0 Q814.6 113.5 778.0 40.0" stroke="#ff9f0a" style="--l:186.8;animation-delay:30.15s"/>
+<path class="t" d="M779.1 187.0 Q820.8 113.5 778.0 40.0" stroke="#64d2ff" style="--l:190.0;animation-delay:30.15s"/>
+<path class="t" d="M779.2 187.0 Q753.7 113.5 778.0 40.0" stroke="#ff9f0a" style="--l:179.6;animation-delay:30.15s"/>
+<path class="t" d="M779.7 187.0 Q734.5 121.0 778.0 55.0" stroke="#bf5af2" style="--l:174.5;animation-delay:30.22s"/>
+<path class="t" d="M779.5 187.0 Q732.8 121.0 778.0 55.0" stroke="#ff9f0a" style="--l:175.4;animation-delay:30.22s"/>
+<path class="t" d="M779.0 187.0 Q805.1 121.0 778.0 55.0" stroke="#64d2ff" style="--l:163.8;animation-delay:30.22s"/>
+<path class="t" d="M780.9 187.0 Q822.7 128.5 778.0 70.0" stroke="#bf5af2" style="--l:157.0;animation-delay:30.29s"/>
+<path class="t" d="M775.1 187.0 Q809.5 128.5 778.0 70.0" stroke="#ff9f0a" style="--l:150.8;animation-delay:30.29s"/>
+<path class="t" d="M778.4 187.0 Q724.9 128.5 778.0 70.0" stroke="#bf5af2" style="--l:163.0;animation-delay:30.29s"/>
+<path class="t" d="M778.5 187.0 Q834.8 136.0 778.0 85.0" stroke="#64d2ff" style="--l:148.2;animation-delay:30.36s"/>
+<path class="t" d="M775.7 187.0 Q802.8 136.0 778.0 85.0" stroke="#bf5af2" style="--l:129.8;animation-delay:30.36s"/>
+<path class="t" d="M775.2 187.0 Q804.0 136.0 778.0 85.0" stroke="#ff9f0a" style="--l:130.7;animation-delay:30.36s"/>
+<path class="t" d="M777.2 187.0 Q825.8 143.5 778.0 100.0" stroke="#bf5af2" style="--l:126.3;animation-delay:30.43s"/>
+<path class="t" d="M777.3 187.0 Q735.8 151.0 778.0 115.0" stroke="#ff9f0a" style="--l:105.8;animation-delay:30.50s"/>
+<path class="t" d="M779.0 187.0 Q828.7 158.5 778.0 130.0" stroke="#bf5af2" style="--l:94.0;animation-delay:30.57s"/>
+<path class="t" d="M775.8 187.0 Q747.3 158.5 778.0 130.0" stroke="#64d2ff" style="--l:81.7;animation-delay:30.57s"/>
+<path class="t" d="M778.1 187.0 Q833.4 158.5 778.0 130.0" stroke="#bf5af2" style="--l:97.0;animation-delay:30.57s"/>
+<path class="t n" d="M778.0 196.0 L794.1 215.7" stroke="#ffd60a" style="--l:42.6;animation-delay:30.17s"/>
+<path class="t" d="M795.1 187.0 Q815.7 113.5 793.0 40.0" stroke="#ff9f0a" style="--l:177.6;animation-delay:30.71s"/>
+<path class="t" d="M794.7 187.0 Q751.9 113.5 793.0 40.0" stroke="#64d2ff" style="--l:189.8;animation-delay:30.71s"/>
+<path class="t" d="M795.2 187.0 Q847.9 113.5 793.0 40.0" stroke="#64d2ff" style="--l:197.0;animation-delay:30.71s"/>
+<path class="t" d="M793.4 187.0 Q745.5 121.0 793.0 55.0" stroke="#64d2ff" style="--l:176.5;animation-delay:30.78s"/>
+<path class="t" d="M795.6 187.0 Q773.8 121.0 793.0 55.0" stroke="#ff9f0a" style="--l:160.2;animation-delay:30.78s"/>
+<path class="t" d="M791.1 187.0 Q842.8 121.0 793.0 55.0" stroke="#ff9f0a" style="--l:178.3;animation-delay:30.78s"/>
+<path class="t" d="M792.2 187.0 Q766.8 143.5 793.0 100.0" stroke="#64d2ff" style="--l:112.9;animation-delay:30.99s"/>
+<path class="t" d="M794.3 187.0 Q825.8 143.5 793.0 100.0" stroke="#ff9f0a" style="--l:116.7;animation-delay:30.99s"/>
+<path class="t n" d="M793.0 196.0 L737.9 168.5" stroke="#ffd60a" style="--l:77.9;animation-delay:30.73s"/>
+<path class="t" d="M808.3 187.0 Q776.2 113.5 808.0 40.0" stroke="#64d2ff" style="--l:183.8;animation-delay:31.26s"/>
+<path class="t" d="M809.5 187.0 Q755.5 113.5 808.0 40.0" stroke="#64d2ff" style="--l:196.6;animation-delay:31.26s"/>
+<path class="t n" d="M808.0 196.0 L825.7 223.1" stroke="#ffd60a" style="--l:57.0;animation-delay:31.28s"/>
+<path class="t n" d="M808.0 196.0 L762.6 178.8" stroke="#ffd60a" style="--l:57.0;animation-delay:31.28s"/>
+<path class="t" d="M825.1 187.0 Q791.7 143.5 823.0 100.0" stroke="#64d2ff" style="--l:116.9;animation-delay:32.10s"/>
+<path class="t" d="M823.2 187.0 Q775.9 143.5 823.0 100.0" stroke="#64d2ff" style="--l:125.8;animation-delay:32.10s"/>
+<path class="t" d="M823.6 187.0 Q855.3 143.5 823.0 100.0" stroke="#bf5af2" style="--l:116.7;animation-delay:32.10s"/>
+<path class="t" d="M820.4 187.0 Q768.0 151.0 823.0 115.0" stroke="#bf5af2" style="--l:112.9;animation-delay:32.17s"/>
+<path class="t n" d="M823.0 196.0 L755.3 212.7" stroke="#ffd60a" style="--l:75.5;animation-delay:31.84s"/>
+<path class="t n" d="M823.0 196.0 L784.7 219.5" stroke="#ffd60a" style="--l:60.7;animation-delay:31.84s"/>
+<path class="t" d="M838.6 187.0 Q816.8 113.5 838.0 40.0" stroke="#bf5af2" style="--l:177.6;animation-delay:32.38s"/>
+<path class="t" d="M835.1 187.0 Q798.7 121.0 838.0 55.0" stroke="#ff9f0a" style="--l:170.6;animation-delay:32.45s"/>
+<path class="t n" d="M838.0 196.0 L886.9 205.7" stroke="#ffd60a" style="--l:52.6;animation-delay:32.40s"/>
 <circle class="b" cx="163.0" cy="196" r="14" style="animation-delay:7.25s"/>
 <circle class="b" cx="178.0" cy="196" r="14" style="animation-delay:7.81s"/>
 <circle class="b" cx="193.0" cy="196" r="14" style="animation-delay:8.37s"/>
@@ -694,6 +699,7 @@
 <rect class="c" x="832" y="79" width="12" height="12" rx="2.5" fill="#ebedf0"><title>2026-12-23: 0 contributions</title></rect>
 <rect class="c" x="832" y="94" width="12" height="12" rx="2.5" fill="#ebedf0"><title>2026-12-24: 0 contributions</title></rect>
 <rect class="c" x="832" y="109" width="12" height="12" rx="2.5" fill="#ebedf0"><title>2026-12-25: 0 contributions</title></rect>
+<rect class="c" x="832" y="124" width="12" height="12" rx="2.5" fill="#ebedf0"><title>2026-12-26: 0 contributions</title></rect>
 <g class="bunch" style="transform-box:fill-box"><g transform="translate(22,196)"><circle r="14" fill="#748ffc" opacity=".18"/><ellipse rx="9" ry="4.2" fill="#4c6ef5"/></g></g>
 <text x="52" y="248" font-size="11" fill="#656d76"><tspan fill="#1f2328" font-weight="600">984 contributions</tspan> in the last year · each one an antiproton annihilation in the trap</text>
 <line x1="740" y1="244" x2="754" y2="244" stroke="#ff9f0a" stroke-width="2" stroke-linecap="round"/><text x="758" y="248" font-size="11" fill="#656d76">π</text>
